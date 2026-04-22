@@ -1,0 +1,10 @@
+# CNGSM - Git Ignore Pattern
+temp_migration/
+temp_migration_motor/
+bin/
+*.exe
+*.zip
+*.log
+__pycache__/
+.cngsm_archive/
+cngsm_vault/
